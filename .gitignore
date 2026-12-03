@@ -1,0 +1,29 @@
+# Dependencies
+node_modules/
+frontend/node_modules/
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+
+# Build & Test Caches
+frontend/dist/
+.pytest_cache/
+backend/.pytest_cache/
+.vite/
+
+# Local Runtime Data & Evidence Vault
+.env
+*.db
+*.sqlite
+*.sqlite3
+backend/tracepoint.db*
+backend/storage/
+evidence_vault/
+generated_reports/
+
+# OS / Editor
+.DS_Store
+*.log
+!sample_evidence/*.log

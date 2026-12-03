@@ -1,0 +1,12 @@
+# SYNTHETIC DEMO EVIDENCE - NOT REAL SYSTEM LOGS
+2026-12-03T08:10:02Z sshd[1012]: Accepted publickey for alice from 10.10.2.15 port 51234 ssh2
+2026-12-03T08:14:19Z systemd[1]: Started Daily Backup Verification Service service=backup-check
+2026-12-03T08:22:01Z sshd[1104]: Failed password for invalid user admin from 198.51.100.42 port 44101 ssh2
+2026-12-03T08:22:04Z sshd[1105]: Failed password for invalid user admin from 198.51.100.42 port 44102 ssh2
+2026-12-03T08:22:07Z sshd[1106]: Failed password for invalid user admin from 198.51.100.42 port 44103 ssh2
+2026-12-03T08:22:10Z sshd[1107]: Failed password for invalid user admin from 198.51.100.42 port 44104 ssh2
+2026-12-03T08:22:13Z sshd[1108]: Failed password for invalid user admin from 198.51.100.42 port 44105 ssh2
+2026-12-03T08:22:16Z sshd[1109]: Failed password for invalid user admin from 198.51.100.42 port 44106 ssh2
+2026-12-03T08:23:05Z sshd[1120]: Accepted password for svc_deploy from 198.51.100.42 port 44180 ssh2
+2026-12-03T08:24:11Z audit[1201]: process=C:\Users\Public\Temp\svchost_upd.exe user=svc_deploy cmd=powershell -enc SQBFAFgA
+2026-12-03T08:30:00Z sshd[1300]: Accepted publickey for bob from 10.10.2.22 port 53012 ssh2

@@ -1,0 +1,66 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+}
+
+body {
+  background-color: #f5f7fa;
+  color: #172033;
+  font-family: "Inter", "IBM Plex Sans", system-ui, sans-serif;
+}
+
+/* Crisp enterprise scrollbar */
+::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f5f7fa;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #94a3b8;
+}
+
+.tp-panel {
+  background-color: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 6px;
+  box-shadow: 0 1px 2px 0 rgba(15, 23, 42, 0.04);
+}
+
+.tp-panel-secondary {
+  background-color: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 6px;
+}
+
+.tp-input {
+  background-color: #ffffff;
+  border: 1px solid #e2e8f0;
+  color: #172033;
+  border-radius: 4px;
+}
+
+.tp-input::placeholder {
+  color: #94a3b8;
+}
+
+.tp-input:focus {
+  outline: none;
+  border-color: #2563eb;
+  box-shadow: 0 0 0 2px rgba(37, 99, 235, 0.12);
+}
+
+.tp-mono {
+  font-family: "IBM Plex Mono", ui-monospace, monospace;
+}

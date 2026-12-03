@@ -1,0 +1,4 @@
+# SYNTHETIC BENIGN BASELINE LOG
+2026-12-03T09:00:00Z sshd[2001]: Accepted publickey for alice from 10.10.2.15 port 51000 ssh2
+2026-12-03T09:05:12Z cron[2010]: Executed routine logrotate maintenance job
+2026-12-03T09:10:44Z sshd[2022]: Accepted publickey for carol from 10.10.2.30 port 51900 ssh2

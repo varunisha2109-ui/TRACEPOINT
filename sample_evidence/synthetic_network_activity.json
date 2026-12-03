@@ -1,0 +1,63 @@
+[
+  {
+    "timestamp": "2026-12-03T08:11:00Z",
+    "src_ip": "10.10.4.55",
+    "dst_ip": "142.250.185.14",
+    "dst_port": 443,
+    "protocol": "TCP",
+    "domain": "update.googleapis.com",
+    "process_name": "chrome.exe",
+    "bytes_sent": 1420,
+    "bytes_recv": 18240,
+    "username": "alice"
+  },
+  {
+    "timestamp": "2026-12-03T08:24:30Z",
+    "src_ip": "10.10.4.55",
+    "dst_ip": "203.0.113.99",
+    "dst_port": 4444,
+    "protocol": "TCP",
+    "domain": "c2-test-telemetry.example.invalid",
+    "url": "http://c2-test-telemetry.example.invalid/stage2.bin",
+    "process_name": "svchost_upd.exe",
+    "bytes_sent": 248500,
+    "bytes_recv": 65536,
+    "username": "svc_deploy"
+  },
+  {
+    "timestamp": "2026-12-03T08:25:15Z",
+    "src_ip": "10.10.4.55",
+    "dst_ip": "203.0.113.99",
+    "dst_port": 4444,
+    "protocol": "TCP",
+    "domain": "c2-test-telemetry.example.invalid",
+    "process_name": "svchost_upd.exe",
+    "bytes_sent": 18200,
+    "bytes_recv": 4096,
+    "username": "svc_deploy"
+  },
+  {
+    "timestamp": "2026-12-03T08:26:00Z",
+    "src_ip": "10.10.4.55",
+    "dst_ip": "203.0.113.99",
+    "dst_port": 4444,
+    "protocol": "TCP",
+    "domain": "c2-test-telemetry.example.invalid",
+    "process_name": "svchost_upd.exe",
+    "bytes_sent": 19400,
+    "bytes_recv": 4096,
+    "username": "svc_deploy"
+  },
+  {
+    "timestamp": "2026-12-03T08:26:45Z",
+    "src_ip": "10.10.4.55",
+    "dst_ip": "203.0.113.99",
+    "dst_port": 4444,
+    "protocol": "TCP",
+    "domain": "c2-test-telemetry.example.invalid",
+    "process_name": "svchost_upd.exe",
+    "bytes_sent": 21100,
+    "bytes_recv": 4096,
+    "username": "svc_deploy"
+  }
+]

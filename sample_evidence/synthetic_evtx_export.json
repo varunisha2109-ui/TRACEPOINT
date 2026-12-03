@@ -1,0 +1,30 @@
+[
+  {
+    "EventID": 4624,
+    "EventRecordID": 9001,
+    "Channel": "Security",
+    "TimeCreated": "2026-12-03T08:10:02+05:30",
+    "TargetUserName": "alice",
+    "IpAddress": "10.10.2.15",
+    "Computer": "WS-FINANCE-04"
+  },
+  {
+    "EventID": 4688,
+    "EventRecordID": 9012,
+    "Channel": "Security",
+    "TimeCreated": "2026-12-03T08:24:12Z",
+    "TargetUserName": "svc_deploy",
+    "NewProcessName": "C:\\Users\\Public\\Temp\\svchost_upd.exe",
+    "CommandLine": "powershell -enc SQBFAFgAIAAoAE4AZQB3AC0ATwBiAGoAZQBjAHQAKQ==",
+    "Computer": "WS-FINANCE-04"
+  },
+  {
+    "EventID": 7045,
+    "EventRecordID": 9018,
+    "Channel": "System",
+    "TimeCreated": "2026-12-03T08:24:50Z",
+    "ServiceName": "SysHealthUpdaterSvc",
+    "ImagePath": "C:\\Users\\Public\\Temp\\svchost_upd.exe",
+    "Computer": "WS-FINANCE-04"
+  }
+]
